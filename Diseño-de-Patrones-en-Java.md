@@ -1,6 +1,6 @@
 # Welcome to the Ejercicios Diseño de Patrones en JAVA wiki!
 ***
-## Modelo Vista Controlador > (MVC)
+## Modelo Vista Controlador (MVC)
 ***
 1. [**Diagrama de Clases MVC:** Aplicado al mayor de 2 números](https://drive.google.com/open?id=1TeQyEmDApeGOur95Mpeh7hzWz2V9EXvf)
 
