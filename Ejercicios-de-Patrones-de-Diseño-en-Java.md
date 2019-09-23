@@ -1,4 +1,4 @@
-**Welcome to the EjerciciosJAVA wiki!**
+**MVC**
 ***
 [**Diagrama de Clases MVC:** Aplicado al mayor de 2 números](https://drive.google.com/open?id=1TeQyEmDApeGOur95Mpeh7hzWz2V9EXvf)
 
