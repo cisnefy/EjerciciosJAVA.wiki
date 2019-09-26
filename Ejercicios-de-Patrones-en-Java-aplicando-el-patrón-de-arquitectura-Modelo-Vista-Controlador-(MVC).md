@@ -14,4 +14,6 @@
 
 1.2 [**Solución Código fuente:** Patrón de arquitectura MVC que permita ver el mayor de 2 números](https://github.com/cisnefy/EjerciciosJAVA/tree/master/JavaApplicationEjerciciosJAVA/src/b%C3%A1sicoJava2)
 
+
+1.3 **Output**: ![](https://github.com/cisnefy/EjerciciosJAVA/blob/master/JavaApplicationEjerciciosJAVA/src/b%C3%A1sicoJava2/outputMayor2numbers.png)
 ***
