@@ -17,3 +17,17 @@
 
 1.3 **Output**: ![](https://github.com/cisnefy/EjerciciosJAVA/blob/master/JavaApplicationEjerciciosJAVA/src/b%C3%A1sicoJava2/outputMayor2numbers.png)
 ***
+
+2. **Problema**: "Declara dos variable numéricas (con el valor que desees), muestra por consola la suma, resta, multiplicación, división y módulo (resto de la división)."
+
+* El anterior ejercicio propuesto fué tomado de: https://www.discoduroderoer.es/ejercicios-propuestos-y-resueltos-basicos-java/
+
+* Antes de empezar a analizar y resolver el problema, recordemos:
+* "_Una **clase** es un nuevo tipo de dato_"
+* "_Un **objeto** son las asignaciones que hacemos a ese nuevo tipo de dato_"
+
+2.1 ![](https://github.com/cisnefy/EjerciciosJAVA/blob/master/JavaApplicationEjerciciosJAVA/src/calculadoraJava/img/calculadoraBasica.png)
+
+2.2 [Solución: código fuente](https://github.com/cisnefy/EjerciciosJAVA/tree/master/JavaApplicationEjerciciosJAVA/src/calculadoraJava)
+
+2.3 [Ouput ](https://github.com/cisnefy/EjerciciosJAVA/blob/master/JavaApplicationEjerciciosJAVA/src/calculadoraJava/img/outputCalculadoraBasica.jpg)
