@@ -30,4 +30,4 @@
 
 2.2 [Solución: código fuente](https://github.com/cisnefy/EjerciciosJAVA/tree/master/JavaApplicationEjerciciosJAVA/src/calculadoraJava)
 
-2.3 [Ouput ](https://github.com/cisnefy/EjerciciosJAVA/blob/master/JavaApplicationEjerciciosJAVA/src/calculadoraJava/img/outputCalculadoraBasica.jpg)
+2.3 Output de prueba: ![](https://github.com/cisnefy/EjerciciosJAVA/blob/master/JavaApplicationEjerciciosJAVA/src/calculadoraJava/img/outputCalculadoraBasica.jpg)
