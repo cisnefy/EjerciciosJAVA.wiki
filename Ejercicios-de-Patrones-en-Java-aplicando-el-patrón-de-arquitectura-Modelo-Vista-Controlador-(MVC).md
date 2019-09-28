@@ -6,7 +6,7 @@
 
 ## Modelo Vista Controlador (MVC)
 ***
-**1. Problema**: "Declara dos variables numéricas (con el valor que desees), e indica cual es mayor de los dos. Si son iguales indicarlo también. Ves cambiando los valores para comprobar que funciona."
+# 1. Problema: "Declara dos variables numéricas (con el valor que desees), e indica cual es mayor de los dos. Si son iguales indicarlo también. Ves cambiando los valores para comprobar que funciona."
 
 * El anterior ejercicio propuesto fué tomado de: https://www.discoduroderoer.es/ejercicios-propuestos-y-resueltos-basicos-java/
 
@@ -18,7 +18,7 @@
 1.3 **Output**: ![](https://github.com/cisnefy/EjerciciosJAVA/blob/master/JavaApplicationEjerciciosJAVA/src/b%C3%A1sicoJava2/outputMayor2numbers.png)
 ***
 
-**2. Problema**: "Declara dos variable numéricas (con el valor que desees), muestra por consola la suma, resta, multiplicación, división y módulo (resto de la división)."
+# 2. Problema: "Declara dos variable numéricas (con el valor que desees), muestra por consola la suma, resta, multiplicación, división y módulo (resto de la división)."
 
 * El anterior ejercicio propuesto fué tomado de: https://www.discoduroderoer.es/ejercicios-propuestos-y-resueltos-basicos-java/
 
