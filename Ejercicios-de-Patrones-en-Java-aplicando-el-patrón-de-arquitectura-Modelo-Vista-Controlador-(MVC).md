@@ -31,3 +31,13 @@
 2.2 [Solución: código fuente](https://github.com/cisnefy/EjerciciosJAVA/tree/master/JavaApplicationEjerciciosJAVA/src/calculadoraJava)
 
 2.3 Output de prueba: ![](https://github.com/cisnefy/EjerciciosJAVA/blob/master/JavaApplicationEjerciciosJAVA/src/calculadoraJava/img/outputCalculadoraBasica.jpg)
+
+# 3. Combinación de los problemas 1 y 2
+
+3.1 ![](https://github.com/cisnefy/EjerciciosJAVA/blob/master/JavaApplicationEjerciciosJAVA/src/numerosJava4/img/combinacionProblemas1y2.png)
+
+3.2 [Código fuente ](https://github.com/cisnefy/EjerciciosJAVA/tree/master/JavaApplicationEjerciciosJAVA/src/numerosJava4)
+
+3.3 ![](https://github.com/cisnefy/EjerciciosJAVA/blob/master/JavaApplicationEjerciciosJAVA/src/numerosJava4/img/combinacionSalida1.png)
+
+3.4 ![](https://github.com/cisnefy/EjerciciosJAVA/blob/master/JavaApplicationEjerciciosJAVA/src/numerosJava4/img/combinacionSalida2.png)
