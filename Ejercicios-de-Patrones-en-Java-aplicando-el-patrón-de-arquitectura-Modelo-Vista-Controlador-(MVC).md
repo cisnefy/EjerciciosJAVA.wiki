@@ -32,7 +32,7 @@
 
 2.3 Output de prueba: ![](https://github.com/cisnefy/EjerciciosJAVA/blob/master/JavaApplicationEjerciciosJAVA/src/calculadoraJava/img/outputCalculadoraBasica.jpg)
 
-# 3. Combinación de los problemas 1 y 2
+# 3. Combinación de los problemas 1 y 2 usando varias vistas
 
 3.1 ![](https://github.com/cisnefy/EjerciciosJAVA/blob/master/JavaApplicationEjerciciosJAVA/src/numerosJava4/img/combinacionProblemas1y2.png)
 
