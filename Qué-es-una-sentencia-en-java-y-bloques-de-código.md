@@ -8,7 +8,7 @@ Cuando un estudiante cree saber todo lo que hay que saber sobre un tema nunca po
 
 Una **iteración** consiste en una repetición de un **bloque de sentencias** un número determinado de veces o hasta que se cumpla una condición.
 
-                                                       **Tipos de sentencias**
+**Tipos de sentencias**
 
 💾 **De creación** de posiciones de memoria (variables y objetos)
 
