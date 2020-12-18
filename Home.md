@@ -4,3 +4,4 @@ Welcome to the EjerciciosJAVA wiki!
 [Qué es una sentencia en java y bloques de código](https://github.com/cisnefy/EjerciciosJAVA/wiki/Qu%C3%A9-es-una-sentencia-en-java-y-bloques-de-c%C3%B3digo)
 
 ![MVC](https://raw.githubusercontent.com/cisnefy/EjerciciosJAVA/master/JavaApplicationEjerciciosJAVA/src/b%C3%A1sicoJava2/MVCmayor2Numeros.png)
+[MVC](https://github.com/cisnefy/EjerciciosJAVA/wiki/Ejercicios-de-Patrones-en-Java-aplicando-el-patr%C3%B3n-de-arquitectura-Modelo-Vista-Controlador-(MVC))
