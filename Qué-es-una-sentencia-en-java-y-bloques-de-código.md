@@ -1,4 +1,4 @@
-**¿Qué es una sentencia en java y bloques de código?**
+                                        **¿Qué es una sentencia en java y bloques de código?**
 
 El primer y único obstáculo para aprender es “**tener la idea que uno ya lo sabe todo**”
 
@@ -8,7 +8,7 @@ Cuando un estudiante cree saber todo lo que hay que saber sobre un tema nunca po
 
 Una **iteración** consiste en una repetición de un **bloque de sentencias** un número determinado de veces o hasta que se cumpla una condición.
 
-Tipos de sentencias 
+                                                       **Tipos de sentencias**
 
 💾 **De creación** de posiciones de memoria (variables y objetos)
 
@@ -19,7 +19,7 @@ Tipos de sentencias
 🛂 **De control** del flujo de programa, como son las sentencias de decisión y de iteración.
 
 
-** ¿Qué es una variable?**
+                                                        ¿**Qué es una variable**?
 
 ![](https://1.bp.blogspot.com/--rKq_mmIsqc/X9s5Yfugd0I/AAAAAAAAApE/JxzChl12OYIJltU2Zx12pSRICAqLkXHswCNcBGAsYHQ/s547/variable.png)
 
